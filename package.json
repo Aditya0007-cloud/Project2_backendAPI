@@ -1,0 +1,17 @@
+{
+  "name": "project-2-backend-api",
+  "version": "1.0.0",
+  "description": "Project 2: a simple backend API with GET and POST endpoints, input handling, and validation.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "backend",
+    "api",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT"
+}

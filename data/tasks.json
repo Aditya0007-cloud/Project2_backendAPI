@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Create backend API endpoints",
+    "description": "Build GET and POST routes for Project 2.",
+    "priority": "high",
+    "dueDate": "2026-06-10",
+    "status": "pending",
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "completedAt": null
+  },
+  {
+    "id": 2,
+    "title": "Validate user input",
+    "description": "Reject invalid task payloads with helpful error responses.",
+    "priority": "medium",
+    "dueDate": null,
+    "status": "completed",
+    "createdAt": "2026-06-03T00:00:00.000Z",
+    "completedAt": "2026-06-03T01:00:00.000Z"
+  }
+]
